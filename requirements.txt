@@ -1,0 +1,11 @@
+torch
+transformers
+unsloth
+datasets
+accelerate
+peft
+trl
+pillow
+matplotlib
+scikit-learn
+python-Levenshtein
